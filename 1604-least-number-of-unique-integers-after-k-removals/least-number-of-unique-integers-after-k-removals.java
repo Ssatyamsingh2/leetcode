@@ -1,3 +1,6 @@
+import java.util.Arrays;
+import java.util.HashMap;
+
 class Solution {
     public int findLeastNumOfUniqueInts(int[] arr, int k) {
         HashMap<Integer, Integer> map = new HashMap<>();
